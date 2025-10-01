@@ -20,7 +20,7 @@ export default function Filter({ Search, setSearch,changeStatus ,destory }) {
 
         <div className="flex justify-between items-center">
 
-          <div className="text-foreground">Filter</div>
+          <div className="text-foreground">Filters</div>
 
           <div className="">
 
@@ -35,13 +35,13 @@ export default function Filter({ Search, setSearch,changeStatus ,destory }) {
         </div>
       </div>
       <div className="w-full  flex justify-between items-center px-2.5 my-3">
-        <div className="">View Color</div>
+        <div className="">View Colors</div>
         <div className="flex justify-evenly gap-10">
           <button onClick={filter} className="bg-green-500 hover:bg-green-700 text-white px-4 py-1 rounded-2xl">
             Filter
           </button>
           <button onClick={changeStatus} className="bg-green-500 hover:bg-green-700 text-white px-4 py-1 rounded">
-            Change Status
+            Change Statuss
           </button>
 
           <button onClick={destory} className="bg-red-500 hover:bg-green-700 text-white px-4 py-1 rounded">
